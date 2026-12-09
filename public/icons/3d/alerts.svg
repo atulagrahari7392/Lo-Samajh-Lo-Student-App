@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <filter id="ds" x="14" y="12" width="100" height="106" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="7" stdDeviation="4" flood-color="#B45309" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="bellGrad" x1="34" y1="20" x2="94" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="badgeRed" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="55%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="109" rx="34" ry="6" fill="#0B2A63" opacity="0.1"/>
+  <g filter="url(#ds)">
+    <!-- Bell Sound Waves -->
+    <path d="M22 46 C17 56 17 68 22 78" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M106 46 C111 56 111 68 106 78" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" opacity="0.5"/>
+    <!-- Clapper -->
+    <circle cx="64" cy="96" r="11" fill="#B45309"/>
+    <circle cx="62" cy="94" r="4" fill="#FDE047" opacity="0.45"/>
+    <!-- Top Loop -->
+    <circle cx="64" cy="24" r="8" fill="#D97706"/>
+    <circle cx="62.5" cy="22.5" r="3" fill="#FEF08A" opacity="0.6"/>
+    <!-- Bell Body -->
+    <path d="M64 26 C44 26 32 41 32 61 L27 78 C25 84 29 90 35 90 H93 C99 90 103 84 101 78 L96 61 C96 41 84 26 64 26 Z" fill="url(#bellGrad)"/>
+    <!-- Bottom Rim Bevel -->
+    <rect x="26" y="81" width="76" height="10" rx="5" fill="#FBBF24"/>
+    <!-- Glossy Highlight Ribbon -->
+    <path d="M49 38 C43 44 41 53 40 65" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.55"/>
+    <!-- Red Alert Dot -->
+    <circle cx="89" cy="37" r="13" fill="url(#badgeRed)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="85" cy="33" r="3.5" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+</svg>

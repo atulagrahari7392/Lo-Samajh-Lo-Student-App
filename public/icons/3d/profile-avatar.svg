@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="bgCircle" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </radialGradient>
+    <clipPath id="avatarClip">
+      <circle cx="64" cy="64" r="56"/>
+    </clipPath>
+    <linearGradient id="hoodie" x1="28" y1="78" x2="100" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0B2A63"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="46" y1="34" x2="84" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE0C2"/>
+      <stop offset="100%" stop-color="#F2B892"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="40" y1="18" x2="88" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5C4033"/>
+      <stop offset="100%" stop-color="#2D1E17"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="56" fill="url(#bgCircle)" stroke="#FFFFFF" stroke-width="4"/>
+  <g clip-path="url(#avatarClip)">
+    <!-- Shoulders / Navy Hoodie -->
+    <path d="M22 122 C24 94 42 84 64 84 C86 84 104 94 106 122 Z" fill="url(#hoodie)"/>
+    <!-- Hoodie Collar & Drawstrings -->
+    <path d="M44 86 C50 96 78 96 84 86" stroke="#1E1B4B" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <line x1="54" y1="92" x2="54" y2="110" stroke="#E0E7FF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="74" y1="92" x2="74" y2="110" stroke="#E0E7FF" stroke-width="3" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="55" y="72" width="18" height="16" rx="8" fill="#E9AE87"/>
+    <!-- Ears -->
+    <circle cx="40" cy="56" r="6" fill="#F2B892"/>
+    <circle cx="88" cy="56" r="6" fill="#F2B892"/>
+    <!-- Head -->
+    <rect x="41" y="30" width="46" height="48" rx="22" fill="url(#skin)"/>
+    <!-- Rosy cheeks -->
+    <ellipse cx="49" cy="60" rx="5" ry="3" fill="#FDA4AF" opacity="0.45"/>
+    <ellipse cx="79" cy="60" rx="5" ry="3" fill="#FDA4AF" opacity="0.45"/>
+    <!-- Eyes & Brows -->
+    <path d="M48 47 Q53 44 58 47" stroke="#3E2723" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M70 47 Q75 44 80 47" stroke="#3E2723" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <circle cx="53" cy="54" r="3.4" fill="#1E293B"/>
+    <circle cx="75" cy="54" r="3.4" fill="#1E293B"/>
+    <circle cx="54.2" cy="52.8" r="1.1" fill="#FFFFFF"/>
+    <circle cx="76.2" cy="52.8" r="1.1" fill="#FFFFFF"/>
+    <!-- Smile -->
+    <path d="M57 65 Q64 70 71 65" stroke="#9A3412" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <!-- 3D Hair -->
+    <path d="M38 48 C37 26 49 18 65 18 C82 18 91 28 89 48 C85 38 77 35 68 37 C59 39 48 37 38 48 Z" fill="url(#hair)"/>
+    <path d="M52 24 C60 21 69 21 76 25" stroke="#8D6E63" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

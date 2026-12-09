@@ -1,0 +1,46 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Android Keystores & Signing Secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+android/keystore.properties
+android/local.properties
+
+# Android Build & Generated Capacitor Outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/capacitor.settings.gradle
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Logs & Editor files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

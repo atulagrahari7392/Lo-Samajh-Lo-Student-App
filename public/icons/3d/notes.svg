@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <filter id="ds" x="14" y="10" width="104" height="108" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#0B2A63" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="padPaper" x1="22" y1="20" x2="86" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="pencilBody" x1="70" y1="30" x2="106" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="62" cy="112" rx="38" ry="6" fill="#0B2A63" opacity="0.1"/>
+  <g filter="url(#ds)">
+    <!-- Notepad 3D Depth Stack -->
+    <rect x="26" y="25" width="66" height="84" rx="11" fill="#CBD5E1"/>
+    <rect x="23" y="22" width="66" height="84" rx="11" fill="#E2E8F0"/>
+    <rect x="20" y="19" width="66" height="84" rx="11" fill="url(#padPaper)" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Header Band -->
+    <path d="M20 30 C20 23.9 24.9 19 31 19 H75 C81.1 19 86 23.9 86 30 V34 H20 V30 Z" fill="#0B2A63"/>
+    <!-- Spiral Coils -->
+    <rect x="29" y="13" width="5" height="12" rx="2.5" fill="#94A3B8"/>
+    <rect x="41" y="13" width="5" height="12" rx="2.5" fill="#94A3B8"/>
+    <rect x="53" y="13" width="5" height="12" rx="2.5" fill="#94A3B8"/>
+    <rect x="65" y="13" width="5" height="12" rx="2.5" fill="#94A3B8"/>
+    <rect x="75" y="13" width="5" height="12" rx="2.5" fill="#94A3B8"/>
+    <!-- Ruled Lines -->
+    <rect x="30" y="45" width="44" height="5" rx="2.5" fill="#6C63FF" opacity="0.85"/>
+    <rect x="30" y="57" width="40" height="4.5" rx="2.25" fill="#94A3B8"/>
+    <rect x="30" y="69" width="36" height="4.5" rx="2.25" fill="#94A3B8"/>
+    <rect x="30" y="81" width="28" height="4.5" rx="2.25" fill="#CBD5E1"/>
+
+    <!-- Floating 3D Pencil -->
+    <g transform="translate(82 64) rotate(32)">
+      <rect x="-8" y="-32" width="16" height="48" rx="3" fill="url(#pencilBody)"/>
+      <rect x="-8" y="-32" width="5" height="48" rx="1.5" fill="#FEF08A" opacity="0.45"/>
+      <!-- Pink Eraser & Ferrule -->
+      <rect x="-8" y="-42" width="16" height="9" rx="4" fill="#FB7185"/>
+      <rect x="-8.5" y="-35" width="17" height="6" rx="1" fill="#CBD5E1"/>
+      <!-- Wood Tip & Lead -->
+      <polygon points="-8,16 8,16 0,31" fill="#FDE68A"/>
+      <polygon points="-3.2,25 3.2,25 0,31" fill="#0F172A"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <filter id="ds" x="10" y="14" width="108" height="104" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#0B2A63" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="paperGrad" x1="20" y1="24" x2="108" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <radialGradient id="globeGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0B2A63"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="109" rx="44" ry="7" fill="#0B2A63" opacity="0.11"/>
+  <g filter="url(#ds)">
+    <!-- Folded Back Sheet -->
+    <rect x="24" y="34" width="84" height="68" rx="12" fill="#94A3B8"/>
+    <rect x="20" y="29" width="84" height="69" rx="12" fill="#CBD5E1"/>
+    <!-- Front Newspaper Sheet -->
+    <rect x="16" y="25" width="84" height="69" rx="12" fill="url(#paperGrad)" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Newspaper Blocks -->
+    <rect x="60" y="37" width="30" height="7" rx="3.5" fill="#0B2A63"/>
+    <rect x="60" y="49" width="30" height="5" rx="2.5" fill="#94A3B8"/>
+    <rect x="26" y="61" width="64" height="5" rx="2.5" fill="#CBD5E1"/>
+    <rect x="26" y="71" width="64" height="5" rx="2.5" fill="#CBD5E1"/>
+    <rect x="26" y="81" width="44" height="5" rx="2.5" fill="#DC2626" opacity="0.8"/>
+
+    <!-- 3D Globe Badge -->
+    <circle cx="38" cy="40" r="20" fill="url(#globeGrad)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <ellipse cx="38" cy="40" rx="9" ry="19" stroke="#BAE6FD" stroke-width="2" fill="none" opacity="0.85"/>
+    <line x1="19" y1="40" x2="57" y2="40" stroke="#BAE6FD" stroke-width="2" opacity="0.85"/>
+    <path d="M23 30 Q38 35 53 30" stroke="#BAE6FD" stroke-width="1.8" fill="none" opacity="0.7"/>
+    <path d="M23 50 Q38 45 53 50" stroke="#BAE6FD" stroke-width="1.8" fill="none" opacity="0.7"/>
+    <circle cx="31" cy="31" r="4" fill="#FFFFFF" opacity="0.35"/>
+  </g>
+</svg>

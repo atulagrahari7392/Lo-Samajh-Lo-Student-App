@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <filter id="ds" x="18" y="14" width="92" height="104" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#DC2626" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="coralCard" x1="26" y1="18" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="45%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="110" rx="32" ry="6" fill="#0B2A63" opacity="0.1"/>
+  <g filter="url(#ds)">
+    <!-- Back Depth -->
+    <rect x="30" y="22" width="70" height="84" rx="16" fill="#9F1239"/>
+    <!-- Front Coral Card -->
+    <rect x="27" y="18" width="70" height="84" rx="16" fill="url(#coralCard)"/>
+    <rect x="31" y="22" width="62" height="10" rx="5" fill="#FFFFFF" opacity="0.22"/>
+    <!-- 3 Check Rows -->
+    <path d="M40 43 L44 47 L51 39" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="57" y="40" width="28" height="6" rx="3" fill="#FFFFFF" opacity="0.9"/>
+
+    <path d="M40 61 L44 65 L51 57" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="57" y="58" width="24" height="6" rx="3" fill="#FFFFFF" opacity="0.85"/>
+
+    <path d="M40 79 L44 83 L51 75" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="57" y="76" width="28" height="6" rx="3" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+</svg>

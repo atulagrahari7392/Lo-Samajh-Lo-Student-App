@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <filter id="ds" x="8" y="8" width="112" height="114" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#0B2A63" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="emeraldCover" x1="16" y1="84" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="amberCover" x1="18" y1="64" x2="110" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="redCover" x1="18" y1="44" x2="108" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F87171"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="navyCover" x1="20" y1="18" x2="108" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0B2A63"/>
+    </linearGradient>
+    <linearGradient id="pages" x1="36" y1="0" x2="104" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEFCE8"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="108" rx="44" ry="8" fill="#0B2A63" opacity="0.12"/>
+  <g filter="url(#ds)">
+    <!-- Book 4 (Bottom Emerald) -->
+    <path d="M22 92 L72 78 C75 77 79 77 82 79 L106 91 C108 92 108 95 106 96 L56 110 C52 111 48 111 45 109 L22 97 C20 96 20 93 22 92 Z" fill="#047857"/>
+    <path d="M25 89 L72 76 L103 91 L54 105 Z" fill="url(#pages)"/>
+    <path d="M20 84 L71 70 C74 69 78 69 81 71 L107 84 C109 85 109 88 106 89 L55 103 C52 104 48 104 45 102 L20 89 C18 88 18 85 20 84 Z" fill="url(#emeraldCover)"/>
+    <path d="M55 96 L106 82" stroke="#A7F3D0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Book 3 (Amber Gold) -->
+    <path d="M24 74 L74 60 C77 59 81 59 84 61 L108 73 C110 74 110 77 108 78 L58 92 C54 93 50 93 47 91 L24 79 C22 78 22 75 24 74 Z" fill="#B45309"/>
+    <path d="M27 71 L74 58 L105 73 L56 87 Z" fill="url(#pages)"/>
+    <path d="M22 66 L73 52 C76 51 80 51 83 53 L109 66 C111 67 111 70 108 71 L57 85 C54 86 50 86 47 84 L22 71 C20 70 20 67 22 66 Z" fill="url(#amberCover)"/>
+    <path d="M57 78 L108 64" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Book 2 (Crimson Red) -->
+    <path d="M21 56 L71 42 C74 41 78 41 81 43 L105 55 C107 56 107 59 105 60 L55 74 C51 75 47 75 44 73 L21 61 C19 60 19 57 21 56 Z" fill="#991B1B"/>
+    <path d="M24 53 L71 40 L102 55 L53 69 Z" fill="url(#pages)"/>
+    <path d="M19 48 L70 34 C73 33 77 33 80 35 L106 48 C108 49 108 52 105 53 L54 67 C51 68 47 68 44 66 L19 53 C17 52 17 49 19 48 Z" fill="url(#redCover)"/>
+    <path d="M54 60 L105 46" stroke="#FECACA" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Book 1 (Top Royal Navy / Blue) -->
+    <path d="M23 38 L73 24 C76 23 80 23 83 25 L107 37 C109 38 109 41 107 42 L57 56 C53 57 49 57 46 55 L23 43 C21 42 21 39 23 38 Z" fill="#0B2A63"/>
+    <path d="M26 35 L73 22 L104 37 L55 51 Z" fill="url(#pages)"/>
+    <path d="M21 29 L72 15 C75 14 79 14 82 16 L108 29 C110 30 110 33 107 34 L56 48 C53 49 49 49 46 47 L21 34 C19 33 19 30 21 29 Z" fill="url(#navyCover)"/>
+    <!-- Gold bookmark & glossy highlight -->
+    <path d="M56 30 L76 24.5 L88 30.5 L68 36 Z" fill="#FFFFFF" opacity="0.22"/>
+    <path d="M40 46 L46 49 L46 60 L43 57 L40 59 Z" fill="#FBBF24"/>
+  </g>
+</svg>
